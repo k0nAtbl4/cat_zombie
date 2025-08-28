@@ -10,3 +10,12 @@ pub struct Mouse;
 
 pub struct Health(i32);
 
+
+#[derive(Debug,Default,Component,PartialEq,Eq)]
+pub enum MouseState{
+    #[default]
+    Idle,
+    Walking,
+    Runing,
+    Scary,
+}
