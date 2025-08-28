@@ -2,7 +2,7 @@ use std::{process::id, time::Duration};
 
 use bevy::prelude::*;
 
-use crate::components::player::{AnimationIndices, AnimationState, AnimationTimer};
+use crate::components::player_animation::{AnimationIndices, AnimationState, AnimationStateFMT, AnimationTimer};
 use rand::Rng;
 
 pub fn animate_sprite(
